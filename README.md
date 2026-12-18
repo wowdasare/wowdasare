@@ -1,21 +1,40 @@
-### Hi, I'm Asare 👋
-Full-stack and mobile engineer in Accra, Ghana. 5+ years building production apps in fintech, payments and healthcare.
+<div align="center">
 
-- 🚀 CTO & Co-founder at CarryMart Ghana
-- 💳 Built MTN MoMo, Paystack and Flutterwave payment flows
-- 📱 Apps live on the App Store and Google Play
+<h2>Hi, I'm Asare 👋</h2>
 
-**Tech**
+<p><b>Full-Stack & Mobile Engineer</b> · Accra, Ghana<br/>
+5+ years building production apps in fintech, payments and healthcare</p>
 
-[![Skills](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,flutter,kotlin,swift,laravel,django,aws,docker,postgres,mongodb,firebase,git)](https://skillicons.dev)
+<a href="https://asaredaniel.com"><img src="https://img.shields.io/badge/Website-asaredaniel.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://linkedin.com/in/asaredaniel"><img src="https://img.shields.io/badge/LinkedIn-asaredaniel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-**Live projects:** [ThrustJob](https://thrustjob.org) · [Attendily](https://attendily.com) · [SermonFlow](https://sermon-flow-gray.vercel.app)
+<br/><br/>
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wowdasare&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+🚀 CTO & Co-founder at <b>CarryMart Ghana</b> &nbsp;·&nbsp; 💳 MTN MoMo, Paystack & Flutterwave payments &nbsp;·&nbsp; 📱 Apps on the App Store & Google Play
 
-[![Streak](https://streak-stats.demolab.com?user=wowdasare&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+<br/><br/>
 
-📫 [asaredaniel.com](https://asaredaniel.com) · [LinkedIn](https://linkedin.com/in/asaredaniel)
+<h3>Tech Stack</h3>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,flutter,kotlin,swift,laravel&perline=8" />
+<br/>
+<img src="https://skillicons.dev/icons?i=django,aws,docker,postgres,mongodb,firebase,git,figma&perline=8" />
+
+<br/><br/>
+
+<h3>Live Projects</h3>
+
+<a href="https://thrustjob.org"><b>ThrustJob</b></a> &nbsp;·&nbsp; <a href="https://attendily.com"><b>Attendily</b></a> &nbsp;·&nbsp; <a href="https://sermon-flow-gray.vercel.app"><b>SermonFlow</b></a>
+
+<br/><br/>
+
+<h3>GitHub Activity</h3>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=380" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wowdasare&layout=compact&theme=tokyonight&hide_border=true&card_width=380&langs_count=6" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=wowdasare&theme=tokyonight&hide_border=true" />
+
+</div>
