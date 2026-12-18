@@ -2,39 +2,27 @@
 
 <h2>Hi, I'm Asare 👋</h2>
 
-<p><b>Full-Stack & Mobile Engineer</b> · Accra, Ghana<br/>
-5+ years building production apps in fintech, payments and healthcare</p>
+<b>Full-Stack & Mobile Engineer</b> · Accra, Ghana · 5+ years building fintech, payments & healthcare apps
 
 <a href="https://asaredaniel.com"><img src="https://img.shields.io/badge/Website-asaredaniel.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://linkedin.com/in/asaredaniel"><img src="https://img.shields.io/badge/LinkedIn-asaredaniel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-<br/><br/>
+</div>
 
-🚀 CTO & Co-founder at <b>CarryMart Ghana</b> &nbsp;·&nbsp; 💳 MTN MoMo, Paystack & Flutterwave payments &nbsp;·&nbsp; 📱 Apps on the App Store & Google Play
+- 🚀 CTO & Co-founder at **CarryMart Ghana**
+- 💳 Built MTN MoMo, Paystack and Flutterwave payment flows
+- 📱 Apps live on the App Store and Google Play
+- 🌐 Live projects: [ThrustJob](https://thrustjob.org) · [Attendily](https://attendily.com) · [SermonFlow](https://sermon-flow-gray.vercel.app)
 
-<br/><br/>
+**Tech Stack**
 
-<h3>Tech Stack</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,flutter,kotlin,swift,laravel,django,aws,docker,postgres,mongodb,firebase,git,figma&perline=16" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,flutter,kotlin,swift,laravel&perline=8" />
-<br/>
-<img src="https://skillicons.dev/icons?i=django,aws,docker,postgres,mongodb,firebase,git,figma&perline=8" />
+**GitHub Activity**
 
-<br/><br/>
-
-<h3>Live Projects</h3>
-
-<a href="https://thrustjob.org"><b>ThrustJob</b></a> &nbsp;·&nbsp; <a href="https://attendily.com"><b>Attendily</b></a> &nbsp;·&nbsp; <a href="https://sermon-flow-gray.vercel.app"><b>SermonFlow</b></a>
-
-<br/><br/>
-
-<h3>GitHub Activity</h3>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=380" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wowdasare&layout=compact&theme=tokyonight&hide_border=true&card_width=380&langs_count=6" />
-
-<br/>
+<p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true&card_width=360" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wowdasare&layout=compact&theme=tokyonight&hide_border=true&card_width=360&langs_count=6" />
+</p>
 
 <img src="https://streak-stats.demolab.com?user=wowdasare&theme=tokyonight&hide_border=true" />
-
-</div>
