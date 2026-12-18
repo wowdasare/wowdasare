@@ -18,6 +18,4 @@ Full-stack and mobile engineer in Accra, Ghana. 5+ years building production app
 
 [![Streak](https://streak-stats.demolab.com?user=wowdasare&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=wowdasare&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
-
 📫 [asaredaniel.com](https://asaredaniel.com) · [LinkedIn](https://linkedin.com/in/asaredaniel)
