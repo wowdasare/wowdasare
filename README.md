@@ -15,7 +15,7 @@ Full-stack and mobile engineer in Accra, Ghana. 5+ years building production app
 **Live projects:** [ThrustJob](https://thrustjob.org) · [Attendily](https://attendily.com) · [SermonFlow](https://sermon-flow-gray.vercel.app)
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wowdasare&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wowdasare&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
